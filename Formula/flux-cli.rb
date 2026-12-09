@@ -7,20 +7,20 @@ class FluxCli < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/lynicis/flux/releases/download/v0.1.4/flux-0.1.4-aarch64-apple-darwin.tar.gz"
-      sha256 "1f0b45f14f24a5a567e9ca7f3354cc6e8faaf28a2fd3cf54765dcb679e2c3326"
+      sha256 "c545eb668da48a5405ae39f83c119018ac4e97424f878962d8964afd226b3e68"
     else
       url "https://github.com/lynicis/flux/releases/download/v0.1.4/flux-0.1.4-x86_64-apple-darwin.tar.gz"
-      sha256 "395752208d340abe414920b24abca4f218b6749938351d7d856368771ab7652d"
+      sha256 "0f1aecd16829cf90172663465dcbda2b99eee2065f05f7a1dfe96e82a9b784bd"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/lynicis/flux/releases/download/v0.1.4/flux-0.1.4-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "19036f921fb7177a59185309046b0a99f124fbae1659208f3ce5c08b77ad875e"
+      sha256 "f41baf59878f9f35d6b3b36f1f9a1522de058989908fed8f05f1c1fb53c4075b"
     else
       url "https://github.com/lynicis/flux/releases/download/v0.1.4/flux-0.1.4-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "02e0778f8b71228e5857d40ca54d831d026bf8251cbb2c18b6babafab157d8b4"
+      sha256 "263f095718043c56d558f3d62a87577d55c5f52d98d3419acbf66bf225cc934e"
     end
   end
 
