@@ -1,26 +1,26 @@
 class FluxCli < Formula
   desc "Native Flutter package manager and script runner"
   homepage "https://github.com/lynicis/flux"
-  version "0.1.6"
+  version "0.1.7"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/lynicis/flux/releases/download/v0.1.6/flux-0.1.6-aarch64-apple-darwin.tar.gz"
-      sha256 "86dfbac42578d27f68794b3882a20f3e4e853841caaf2fd22cc871b363ed3f0e"
+      url "https://github.com/lynicis/flux/releases/download/v0.1.7/flux-0.1.7-aarch64-apple-darwin.tar.gz"
+      sha256 "2b1aff6c78c8b5c6992b5509671ff9e8cde0c6f5893fa35c9be630424a222675"
     else
-      url "https://github.com/lynicis/flux/releases/download/v0.1.6/flux-0.1.6-x86_64-apple-darwin.tar.gz"
-      sha256 "05b5b62888159d8a8a40f905c0c67410c111c29395b1dec92de17ab066369c3e"
+      url "https://github.com/lynicis/flux/releases/download/v0.1.7/flux-0.1.7-x86_64-apple-darwin.tar.gz"
+      sha256 "3c95af6760bfa0b7bf61d4128f8790f7b3e044ec0bb5453df0207d07733cdd26"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/lynicis/flux/releases/download/v0.1.6/flux-0.1.6-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "57c27ad74376ffd840a8f7a88b5afe749d6d80b3d1f1076a75673289e8c6ea36"
+      url "https://github.com/lynicis/flux/releases/download/v0.1.7/flux-0.1.7-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "965b178393c14a4d8e97e008b9e42494d0e34df1606c2af7dd8b7a79cbc11330"
     else
-      url "https://github.com/lynicis/flux/releases/download/v0.1.6/flux-0.1.6-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "130cc8859f39682f608d364f73b240871537c3bc0dd99ddb3a745cbd27781bcb"
+      url "https://github.com/lynicis/flux/releases/download/v0.1.7/flux-0.1.7-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8cd2a7662cc523e6ebadcc8031fd0273f13628670172b6eb7ce10cf7cfb5a6d0"
     end
   end
 
