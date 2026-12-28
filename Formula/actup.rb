@@ -2,8 +2,8 @@ class Actup < Formula
   desc "Upgrade GitHub Actions versions interactively from your terminal"
   homepage "https://github.com/lynicis/actup"
   url "https://github.com/lynicis/actup.git",
-      tag:      "v0.10.4",
-      revision: "10ba66e4c5decd60c7c93549d3cef4786c15879b"
+      tag:      "v0.10.5",
+      revision: "c8ae4379bf084d77fc597f5652d05c949a14d167"
   license "MIT"
   head "https://github.com/lynicis/actup.git", branch: "main"
 
