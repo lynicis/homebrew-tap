@@ -1,10 +1,10 @@
 class Veilnet < Formula
   desc "Experimental macOS WireGuard client"
   homepage "https://github.com/lynicis/veilnet"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
-  url "https://github.com/lynicis/veilnet/releases/download/v0.1.0/veilnet-0.1.0-macos-arm64.tar.gz"
-  sha256 "00f312bde2b65890a95dc9339259b7b0cb4484706e27995b5c4e9e64bdd7876a"
+  url "https://github.com/lynicis/veilnet/releases/download/v0.1.1/veilnet-0.1.1-macos-arm64.tar.gz"
+  sha256 "f842239226c10d694f0cc1279e5adb14c4c58bc6a8760f01b20c7b0acaf17f5e"
 
   depends_on :macos
   depends_on arch: :arm64
